@@ -1,0 +1,530 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #fffaf5;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+span {
+    color: orange;
+}
+
+header {
+    width: 100%;
+    height: 84px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.links-box {
+    display: flex;
+    gap: 30px;
+}
+
+.links {
+    font-weight: normal;
+    transition: 0.3s;
+}
+
+.links:hover {
+    transform: scale(1.1);
+}
+
+.h3,
+.h33 {
+    font-weight: normal;
+    transition: 0.3s;
+}
+
+.h3:hover,
+.h33:hover {
+    transform: scale(1.1);
+}
+
+.btn {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.btn2 {
+    background-color: white;
+    color: orange;
+    border: 2px solid orange;
+    padding: 10px 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    transform: scale(1.1);
+}
+
+.zor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 50px;
+}
+
+.idk {
+    width: 50%;
+    animation: katta 1s;
+}
+
+.kichik {
+    color: orange;
+}
+
+.idk h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.matn {
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.btns {
+    display: flex;
+    gap: 15px;
+}
+
+.img {
+    width: 45%;
+    height: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+    animation: katta 1s;
+}
+
+.zor2 {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: white;
+    padding: 40px;
+}
+
+.son {
+    text-align: center;
+    transition: 0.3s;
+}
+
+.son:hover {
+    transform: scale(1.1);
+}
+
+.son h2 {
+    color: orange;
+}
+
+.features,
+.steps,
+.menu,
+.pricing,
+.contact {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.title {
+    margin-bottom: 10px;
+}
+
+.title-p {
+    color: gray;
+    margin-bottom: 40px;
+}
+
+.box {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card p {
+    color: gray;
+    margin-top: 10px;
+}
+
+.zor3 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.teskari {
+    flex-direction: row-reverse;
+    background-color: #fff0e6;
+}
+
+.img2 {
+    width: 50%;
+    height: 350px;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.img2:hover {
+    transform: scale(1.05);
+}
+
+.idk2 {
+    width: 50%;
+}
+
+.idk2 p {
+    color: gray;
+    margin: 20px 0;
+}
+
+.box2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.step {
+    width: 250px;
+    padding: 30px;
+    border: 2px solid orange;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.step:hover {
+    transform: scale(1.1);
+}
+
+.step h2 {
+    color: orange;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.food {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    border: 1px solid #eee;
+}
+
+.rasm {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.food:hover .rasm {
+    transform: scale(1.1);
+}
+
+.food p {
+    color: orange;
+}
+
+.box3 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.price {
+    width: 280px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.price:hover {
+    transform: scale(1.05);
+}
+
+.price h1 {
+    color: orange;
+    margin: 10px 0;
+}
+
+.price p {
+    color: gray;
+    margin-bottom: 8px;
+}
+
+.zor-price {
+    background-color: black;
+    color: white;
+}
+
+.forma {
+    width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.forma input,
+.forma textarea {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 40px 50px 20px;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.footer-box p {
+    color: gray;
+    margin-top: 8px;
+}
+
+.footer-box a {
+    color: gray;
+}
+
+.copy {
+    text-align: center;
+    color: gray;
+}
+
+.up {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    transition: 0.3s;
+}
+
+.up:hover {
+    transform: scale(1.2);
+}
+
+@keyframes katta {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+/* ===== КОРЗИНА ===== */
+
+.cart-btn {
+    position: relative;
+    font-size: 26px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cart-btn:hover {
+    transform: scale(1.1);
+}
+
+.count {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background-color: orange;
+    color: white;
+    font-size: 12px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+}
+
+.add {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.fon {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 99;
+}
+
+.fon.open {
+    display: block;
+}
+
+.cart {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 370px;
+    height: 100%;
+    background-color: white;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: 0.4s;
+    z-index: 100;
+}
+
+.cart.open {
+    transform: translateX(0);
+}
+
+.cart-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.close {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.empty {
+    color: gray;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.cart-item .info {
+    flex: 1;
+}
+
+.cart-item .info p {
+    color: orange;
+    margin-top: 5px;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.qty button {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid orange;
+    background-color: white;
+    color: orange;
+    cursor: pointer;
+}
+
+.cart-bottom {
+    border-top: 2px solid #eee;
+    padding-top: 15px;
+}
+
+.cart-bottom h3 {
+    margin-bottom: 15px;
+}
+
+.cart-bottom .btn,
+.cart-bottom .btn2 {
+    flex: 1;
+    cursor: pointer;
+}
